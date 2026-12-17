@@ -3,11 +3,7 @@
 
 [![Maven Central](https://img.shields.io/maven-central/v/org.tauasa/tui-java)](https://central.sonatype.com/artifact/org.tauasa/tui-java)
 
-This is a toolbox of java stuffs I started putting together in 1998.
-
-It evolved as java evolved beginning with `JDK1.1`. Active development ended around 2012 but I recently started using it again for prototyping. 
-
-Most of the functionality in this library is available via Spring, Guice, Apache Commons, and/or later JDK releases. I still use it out of habit and because it's easy.
+A toolbox of old java utility classes. Most of the functionality in this library is available via Spring, Guice, Apache Commons, and/or later JDK releases. I still use it out of habit and because it's easy.
 
 A lot of this project is `code archeology`. Its unit tests cover the security fixes in 1.0.1, not the whole library. It's still used in a few legacy/enterprise production environments but use at your own risk.
 

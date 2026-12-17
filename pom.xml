@@ -9,7 +9,7 @@
 	<name>Tui Java Stuffs</name>
 	<description>
 	Tui Java Stuffs is a small collection of java libs that can be used to quickly spin up an app or use
-	it within in a bloated JEE application. 
+	it within a bloated JEE application. 
 	</description>
 	<url>https://github.com/tauasa/tui-java</url>
 	<inceptionYear>2007</inceptionYear>
