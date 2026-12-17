@@ -1,6 +1,8 @@
 
 # **tui-java**
 
+[![Maven Central](https://img.shields.io/maven-central/v/org.tauasa/tui-java)](https://central.sonatype.com/artifact/org.tauasa/tui-java)
+
 This is a toolbox of java stuffs I started putting together in 1998.
 
 It evolved as java evolved beginning with `JDK1.1`. Active development ended around 2012 but I recently started using it again for prototyping. 
